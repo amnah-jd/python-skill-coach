@@ -12,3 +12,8 @@ A small Python agent that checks my Python skills with quick questions and gives
 - Asks for your name
 - Asks 8 Python basics questions (math, strings, remainders, powers)
 - Checks each answer and shows your score
+
+## Next steps
+- Add a topic menu
+- Add feedback based on the score
+- Use claude to generate questions
