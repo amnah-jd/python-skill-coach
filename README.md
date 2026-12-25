@@ -1,7 +1,6 @@
-
 # Python Skill Coach
 
-A small Python agent that checks my Python skills with quick questions and gives a score.
+A small Python agent that checks my Python skills with quick questions, gives feedback, and saves my progress.
 
 ## How to run
 1. Install Python
@@ -10,10 +9,16 @@ A small Python agent that checks my Python skills with quick questions and gives
 
 ## What it does
 - Asks for your name
-- Asks 8 Python basics questions (math, strings, remainders, powers)
+- Lets you choose to take a quiz or see past results
+- Two topics: Math (5 questions) and Strings (3 questions)
 - Checks each answer and shows your score
+- Gives feedback based on your score
+- Saves each result to progress.txt
+- Shows your past results
+
+## What I learned
+Variables, lists, dictionaries, loops, if/else, reading and writing files, and using Git and GitHub.
 
 ## Next steps
-- Add a topic menu
-- Add feedback based on the score
-- Use claude to generate questions
+- Add more questions and topics
+- Use Claude to generate questions and give personal feedback
