@@ -17,8 +17,6 @@ A small Python agent that checks my Python skills with quick questions, gives fe
 - Shows your past results
 
 ## What I learned
-Variables, lists, dictionaries, loops, if/else, reading and writing files, and using Git and GitHub.
+Variables, lists, dictionaries, loops, if/else, reading and writing files, and using  GitHub.
 
-## Next steps
-- Add more questions and topics
-- Use Claude to generate questions and give personal feedback
+
